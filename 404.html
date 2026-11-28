@@ -30,7 +30,8 @@
   .hero:not(.has-video) { margin-top: 1rem; padding: 0; }
   .hero:not(.has-video) > div:not([class]) { padding: 1.3rem 1.3rem 1.5rem; }
   @media (max-width: 55.99rem) { .hero:not(.has-video) { margin-top: clamp(4rem, 16vh, 9rem); } }
-  .hero.has-video { width: auto; }
+  .hero.has-video { width: auto; border-top: 4px solid #f5efe3; border-bottom: 4px solid #f5efe3;
+    box-shadow: 0 10px 28px rgba(30,20,8,.32), 0 -6px 18px rgba(30,20,8,.18); }
   .cards { grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
   .proof { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
   .ba { grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }

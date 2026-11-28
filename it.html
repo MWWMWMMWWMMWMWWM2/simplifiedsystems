@@ -92,6 +92,8 @@
   .spots img:nth-child(1) { border-radius: 1.6rem 1.1rem 1.4rem 1.2rem / 1.2rem 1.5rem 1.1rem 1.6rem; }
   .spots img:nth-child(2) { border-radius: 1.1rem 1.5rem 1.2rem 1.6rem / 1.5rem 1.1rem 1.6rem 1.2rem; }
   .spots img:nth-child(3) { border-radius: 1.4rem 1.2rem 1.7rem 1.1rem / 1.1rem 1.6rem 1.2rem 1.5rem; }
+  .spots { max-width: none; gap: 1rem; }
+  @media (max-width: 30rem) { .spots { gap: .5rem; } }
   .hero-art:empty { display: none; }
   .hero-vid[hidden], .hero-pause[hidden], .hero-credit[hidden] { display: none; }
   @media (max-width: 55.99rem) { .hero-vid, .hero-pause, .hero-credit { display: none; } }
@@ -136,7 +138,8 @@
   .hero:not(.has-video) { margin-top: 1rem; padding: 0; }
   .hero:not(.has-video) > div:not([class]) { padding: 1.3rem 1.3rem 1.5rem; }
   @media (max-width: 55.99rem) { .hero:not(.has-video) { margin-top: clamp(4rem, 16vh, 9rem); } }
-  .hero.has-video { width: auto; }
+  .hero.has-video { width: auto; border-top: 4px solid #f5efe3; border-bottom: 4px solid #f5efe3;
+    box-shadow: 0 10px 28px rgba(30,20,8,.32), 0 -6px 18px rgba(30,20,8,.18); }
   .cards { grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
   .proof { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
   .ba { grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }
@@ -223,7 +226,7 @@
 </script>
 <main>
   <p class="why">Non sono problemi inventati. In un sondaggio, i titolari d'impresa dedicavano circa un terzo della settimana alla burocrazia (<a href="https://www.timeetc.com/resources/how-to-achieve-more/the-big-price-of-small-tasks-how-entrepreneurs-may-be-unwittingly-keeping-their-businesses-small" rel="noopener">Time etc, 2023</a>). Tra le imprese britanniche che hanno rilevato una violazione o un attacco informatico nell'ultimo anno, l'85% aveva subito tentativi di phishing (<a href="https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025" rel="noopener">governo britannico, 2025</a>). E il 95,9% delle home page del milione di siti più visitati non supera i controlli automatici di accessibilità (<a href="https://webaim.org/projects/million/" rel="noopener">WebAIM, 2026</a>).</p>
-  <div class="spots"><img src="img/spot-shop.webp" alt="" width="660" height="440" loading="lazy" decoding="async"><img src="img/spot-craft.webp" alt="" width="660" height="440" loading="lazy" decoding="async"><img src="img/spot-people.webp" alt="" width="660" height="440" loading="lazy" decoding="async"></div>
+  <div class="spots"><img src="img/spot-shop.webp" alt="" width="900" height="600" loading="lazy" decoding="async"><img src="img/spot-craft.webp" alt="" width="900" height="600" loading="lazy" decoding="async"><img src="img/spot-people.webp" alt="" width="900" height="600" loading="lazy" decoding="async"></div>
   <p class="also">Risolviamo i problemi per intero. Per questo cerchiamo anche quelli che stanno subito accanto: quelli che non hai ancora nominato, ma che contano. Te li segnaliamo per tempo e, se vuoi, risolviamo anche quelli.</p>
   <p>Ci affidi il lavoro una volta. Alcune cose, come la sicurezza delle e-mail, vanno fatte per fasi sicure. Quelle fasi le seguiamo noi, chiedendoti meno tempo possibile. I nostri prezzi sono fissi e pubblicati.</p>
   <p class="note">Questa pagina è stata tradotta con l'IA. Prezzi, condizioni e informativa sulla privacy sono in inglese: <a href="prices.html?lang=it" hreflang="en">Prezzi</a> · <a href="privacy.html?lang=it" hreflang="en">Privacy</a></p>

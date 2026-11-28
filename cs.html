@@ -92,6 +92,8 @@
   .spots img:nth-child(1) { border-radius: 1.6rem 1.1rem 1.4rem 1.2rem / 1.2rem 1.5rem 1.1rem 1.6rem; }
   .spots img:nth-child(2) { border-radius: 1.1rem 1.5rem 1.2rem 1.6rem / 1.5rem 1.1rem 1.6rem 1.2rem; }
   .spots img:nth-child(3) { border-radius: 1.4rem 1.2rem 1.7rem 1.1rem / 1.1rem 1.6rem 1.2rem 1.5rem; }
+  .spots { max-width: none; gap: 1rem; }
+  @media (max-width: 30rem) { .spots { gap: .5rem; } }
   .hero-art:empty { display: none; }
   .hero-vid[hidden], .hero-pause[hidden], .hero-credit[hidden] { display: none; }
   @media (max-width: 55.99rem) { .hero-vid, .hero-pause, .hero-credit { display: none; } }
@@ -136,7 +138,8 @@
   .hero:not(.has-video) { margin-top: 1rem; padding: 0; }
   .hero:not(.has-video) > div:not([class]) { padding: 1.3rem 1.3rem 1.5rem; }
   @media (max-width: 55.99rem) { .hero:not(.has-video) { margin-top: clamp(4rem, 16vh, 9rem); } }
-  .hero.has-video { width: auto; }
+  .hero.has-video { width: auto; border-top: 4px solid #f5efe3; border-bottom: 4px solid #f5efe3;
+    box-shadow: 0 10px 28px rgba(30,20,8,.32), 0 -6px 18px rgba(30,20,8,.18); }
   .cards { grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
   .proof { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
   .ba { grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }
@@ -223,7 +226,7 @@
 </script>
 <main>
   <p class="why">Nejsou to vymyšlené problémy. V jednom průzkumu trávili majitelé firem asi třetinu týdne administrativou (<a href="https://www.timeetc.com/resources/how-to-achieve-more/the-big-price-of-small-tasks-how-entrepreneurs-may-be-unwittingly-keeping-their-businesses-small" rel="noopener">Time etc, 2023</a>). Z britských firem, které za poslední rok zjistily průnik nebo útok, se 85 % setkalo s phishingem (<a href="https://www.gov.uk/government/statistics/cyber-security-breaches-survey-2025/cyber-security-breaches-survey-2025" rel="noopener">britská vláda, 2025</a>). A 95,9 % domovských stránek milionu největších webů neprojde automatickými testy přístupnosti (<a href="https://webaim.org/projects/million/" rel="noopener">WebAIM, 2026</a>).</p>
-  <div class="spots"><img src="img/spot-shop.webp" alt="" width="660" height="440" loading="lazy" decoding="async"><img src="img/spot-craft.webp" alt="" width="660" height="440" loading="lazy" decoding="async"><img src="img/spot-people.webp" alt="" width="660" height="440" loading="lazy" decoding="async"></div>
+  <div class="spots"><img src="img/spot-shop.webp" alt="" width="900" height="600" loading="lazy" decoding="async"><img src="img/spot-craft.webp" alt="" width="900" height="600" loading="lazy" decoding="async"><img src="img/spot-people.webp" alt="" width="900" height="600" loading="lazy" decoding="async"></div>
   <p class="also">Řešíme problémy celé. Proto hledáme i ty hned vedle: ty, které jste ještě nezmínili, ale které jsou důležité. Řekneme vám o nich včas, a když budete chtít, vyřešíme i je.</p>
   <p>Práci nám předáte jednou. Některé věci, třeba zabezpečení e-mailu, se dělají v bezpečných krocích. Ty kroky uděláme za vás a vezmeme vám co nejméně času. Naše ceny jsou pevné a zveřejněné.</p>
   <p class="note">Tato stránka byla přeložena pomocí AI. Ceny, podmínky a informace o ochraně soukromí jsou v angličtině: <a href="prices.html?lang=cs" hreflang="en">Ceny</a> · <a href="privacy.html?lang=cs" hreflang="en">Soukromí</a></p>
