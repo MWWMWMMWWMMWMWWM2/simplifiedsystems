@@ -111,6 +111,10 @@
     background: #a7bccd url("/img/town-1600.webp") 62% 55% / cover no-repeat; }
   @media (min-width: 100rem), (min-width: 60rem) and (min-resolution: 1.5dppx) { body::before { background-image: url("/img/town-2400.webp"); } }
   @media (max-aspect-ratio: 4/5) { body::before { background-image: url("/img/town-tall.webp"); background-position: 50% 50%; } }
+  /* quieter town (28 Nov 2026, evening): a light paper-coloured veil and a little less colour, so the big red house
+     frames the page instead of competing with the text */
+  body::before { filter: saturate(.85); }
+  body::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: rgba(245,239,227,.3); }
   .topbar, body > header:not(.hero), main, footer, .hero:not(.has-video) > div:not([class]) {
     background: rgba(245,239,227,.95); border-radius: 1.1rem; box-shadow: 0 1px 2px rgba(40,30,15,.10), 0 12px 32px rgba(40,30,15,.22); }
   @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { @media (min-width: 56rem) and (hover: hover) {
@@ -125,11 +129,29 @@
   @media (max-width: 55.99rem) { .hero:not(.has-video) { margin-top: clamp(4rem, 16vh, 9rem); } }
   .hero.has-video { width: auto; border-top: 4px solid #f5efe3; border-bottom: 4px solid #f5efe3;
     box-shadow: 0 10px 28px rgba(30,20,8,.32), 0 -6px 18px rgba(30,20,8,.18); }
+  /* the film band fills the first screen and ends a little above its bottom edge (28 Nov 2026, evening) */
+  @media (min-width: 56rem) {
+    .hero.has-video { min-height: min(calc(100vh - var(--tb, 3.9rem) - 2.25rem), 58rem); min-height: min(calc(100svh - var(--tb, 3.9rem) - 2.25rem), 58rem);
+      align-content: center; grid-template-columns: minmax(0, 1.4fr) 1fr; padding-top: 2.2rem; padding-bottom: 2.2rem; }
+    .hero.has-video h1 { font-size: clamp(2.2rem, 3.2vw, 2.7rem); margin-bottom: .7rem; }
+    .hero.has-video p.lead { font-size: 1.05rem; line-height: 1.58; margin: .55rem 0; }
+    .hero.has-video .cta { margin-top: .3rem; }
+  }
+  @media (min-width: 56rem) and (max-height: 900px) {
+    .hero.has-video { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+    .hero.has-video h1 { font-size: clamp(2rem, 3vw, 2.4rem); margin-bottom: .45rem; }
+    .hero.has-video p.lead { font-size: 1rem; line-height: 1.5; margin: .4rem 0; }
+  }
+  @media (min-width: 56rem) and (max-height: 700px) {
+    .hero.has-video { padding-top: 1.1rem; padding-bottom: 1.1rem; }
+    .hero.has-video h1 { font-size: 1.9rem; margin-bottom: .4rem; }
+    .hero.has-video p.lead { font-size: .94rem; line-height: 1.44; margin: .34rem 0; }
+  }
   .cards { grid-template-columns: repeat(auto-fit, minmax(min(19rem, 100%), 1fr)); }
   .proof { grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); }
   .ba { grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }
   @media (max-width: 30rem) { body > header:not(.hero), main, footer, .hero:not(.has-video) > div:not([class]) { padding-left: 1rem; padding-right: 1rem; } }
-  @media print { body::before { display: none; } .topbar, body > header, main, footer, .hero > div { box-shadow: none; background: none; } }
+  @media print { body::before, body::after { display: none; } .topbar, body > header, main, footer, .hero > div { box-shadow: none; background: none; } }
 </style>
 <link rel="canonical" href="https://simplifiedsystems.no/data-automation-sv.html">
 <link rel="alternate" hreflang="en" href="https://simplifiedsystems.no/data-automation.html">
